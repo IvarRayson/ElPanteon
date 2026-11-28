@@ -1,3 +1,108 @@
 <resources>
-    <string name="app_name">ElPanteon</string>
+    <string name="app_name">El Panteón</string>
+
+    <!-- PANTALLA INICIO -->
+    <string name="titulo_inicio">El Panteón</string>
+    <string name="yggdrasil">Yggdrasil  &gt;</string>
+    <string name="los_nueve_mundos">LOS NUEVE MUNDOS</string>
+    <string name="buscar_leyenda">Buscar una leyenda...</string>
+    <string name="glosario">Glosario</string>
+    <string name="leyendas_principales">LEYENDAS PRINCIPALES</string>
+    <string name="dioses_no_encontrados">No se encontraron dioses.</string>
+
+    <!-- NAVEGACIÓN -->
+    <string name="perfil_proximamente">Perfil próximamente</string>
+    <string name="perfil">Perfil</string>
+    <string name="inicio">Inicio</string>
+    <string name="home">Home</string>
+    <string name="biblioteca">Biblioteca</string>
+    <string name="retroceso">Retroceso</string>
+    <string name="atras">Atrás</string>
+
+    <!-- ACCIONES ACTIVIDAD BIBLIOTECA -->
+    <string name="eliminado">Eliminado</string>
+    <string name="error_al_eliminar">No ha sido posible eliminar el dios</string>
+    <string name="error_al_actualizar">No ha sido posible actualizar las creaciones</string>
+
+    <!-- ACCIONES PANTALLA BIBLIOTECA -->
+    <string name="eliminar_creacion">Eliminar creación</string>
+    <string name="confirmar_eliminacion_creacion">Se va a eliminar a %1$s.\n\n¿Estás seguro?</string>
+    <string name="biblioteca_panteon">Biblioteca Panteón</string>
+    <string name="titulo_en_favoritos">Dioses Favoritos</string>
+    <string name="titulo_en_favoritos_mitos">Mitos Favoritos</string>
+    <string name="titulo_en_creaciones">Mis Creaciones</string>
+    <string name="sin_favoritos">Todavía no tienes dioses favoritos.</string>
+    <string name="sin_favoritos_mitos">Todavía no tienes mitos favoritos.</string>
+    <string name="sin_creaciones">Todavía no has creado ningún dios.</string>
+
+    <!-- ACCIONES ACTIVIDAD CREAR -->
+    <string name="creado">Has creado el Dios</string>
+    <string name="error_al_crear">No se ha podido crear</string>
+    <string name="cambios_sin_guardar">Cambios sin guardar</string>
+    <string name="confirmar_descartar_cambios">¿Quieres salir sin guardar los cambios?</string>
+    <string name="descartar_cambios">Descartar</string>
+    <string name="seguir_editando">Seguir editando</string>
+
+    <!-- PANTALLA CREA -->
+    <string name="crear_un_dios">Crea un Dios</string>
+    <string name="nueva_tarjeta_dios">Nueva tarjeta de Dios</string>
+    <string name="imagen_url">Imagen (URL)</string>
+    <string name="ejemplo_url_imagen">https://ejemplo.com/imagen.jpg</string>
+    <string name="nombre_dios">Nombre del dios</string>
+    <string name="reino_crear">Reino</string>
+    <string name="nota_curiosidad">Nota o curiosidad</string>
+    <string name="guardando">Guardando...</string>
+    <string name="guardar">Guardar</string>
+    <string name="completar_creacion">Completa y añádelo a tu Biblioteca personal</string>
+
+    <!-- TEXTO PANTALLA GLOSARIO -->
+    <string name="glosario_de_dioses">Glosario de dioses</string>
+
+    <!-- ACCIONES PANTALLA TARJETA DIOS -->
+    <string name="eliminado_de_favoritos">Eliminado de favoritos</string>
+    <string name="anadido_a_favoritos">Añadido a favoritos</string>
+    <string name="error_favoritos">No se ha podido actualizar favoritos.</string>
+    <string name="volver_atras">Volver</string>
+
+    <!-- ACCIONES FavoriteButton -->
+    <string name="quitar_de_favorito">Quitar de favorito</string>
+    <string name="anadir_a_favorito">Añadir a favorito</string>
+
+    <!-- TARJETA DIOS -->
+    <string name="dios_no_encontrado">No se ha encontrado el dios.</string>
+
+    <!-- ACCIONES ComponenteMoreVert -->
+    <string name="opciones">Opciones</string>
+
+    <!-- ACCIONES ButtonsActions - ComponenteMoreVert -->
+    <string name="detalles">Detalles</string>
+    <string name="eliminar">Eliminar</string>
+
+    <!-- ACCIONES ConfirmationDialog -->
+    <string name="cancelar">Cancelar</string>
+
+    <!-- ACCIONES ExpandSearchBar -->
+    <string name="buscar_indicativo">Buscar...</string>
+    <string name="buscar">Buscar</string>
+    <string name="volver">Volver</string>
+
+    <!-- SECCIÓN ImagenDios -->
+    <string name="imagen_de_leyenda">Imagen de %1$s</string>
+    <string name="favorito">Favorito</string>
+
+    <!-- SECCIÓN HistoriaDios -->
+    <string name="mitologia">Mitología</string>
+    <string name="sin_historias">Todavía no hay historias registradas para este dios.</string>
+
+    <!-- SECCIÓN ReinoDios -->
+    <string name="reino">Reino: %1$s</string>
+
+    <!-- SECCIÓN AtributoDios -->
+    <string name="atributos">Atributos</string>
+
+    <!-- SECCIÓN NotaDios -->
+    <string name="curiosidad">Curiosidad</string>
+    <string name="anterior">Anterior</string>
+    <string name="siguiente">Siguiente</string>
+    <string name="escoge_un_reino">Escoge un reino:</string>
 </resources>

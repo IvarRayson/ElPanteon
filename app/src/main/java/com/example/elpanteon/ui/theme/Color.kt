@@ -2,10 +2,24 @@ package com.example.elpanteon.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val Purple80 = Color(0xFFD0BCFF)
-val PurpleGrey80 = Color(0xFFCCC2DC)
-val Pink80 = Color(0xFFEFB8C8)
+val NegroPanteon = Color(0xFF000000)
+val VerdeYggdrasil = Color(0xFF4D9C87)
+val VerdeOscuroPanteon = Color(0xFF006A4E)
+val MarronPanteon = Color(0xFF8A8173)
+val BlancoPanteon = Color(0xFFFFFFFF)
+val GrisOscuroPanteon = Color(0xFF333333)
+val RojoFavorito = Color(0xFFC62828)
 
-val Purple40 = Color(0xFF6650a4)
-val PurpleGrey40 = Color(0xFF625b71)
-val Pink40 = Color(0xFF7D5260)
+// COLORES DE ERROR - TEMA CLARO
+
+val ErrorClaroPanteon = Color(0xFFB3261E)
+val OnErrorClaroPanteon = Color(0xFFFFFFFF)
+val ErrorContainerClaroPanteon = Color(0xFFF9DEDC)
+val OnErrorContainerClaroPanteon = Color(0xFF410E0B)
+
+// COLORES DE ERROR - TEMA OSCURO
+
+val ErrorOscuroPanteon = Color(0xFFF2B8B5)
+val OnErrorOscuroPanteon = Color(0xFF601410)
+val ErrorContainerOscuroPanteon = Color(0xFF8C1D18)
+val OnErrorContainerOscuroPanteon = Color(0xFFF9DEDC)
