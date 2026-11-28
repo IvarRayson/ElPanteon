@@ -21,7 +21,7 @@ import com.example.elpanteon.ui.theme.BlancoPanteon
 
 @Composable
 fun EstandarVCard(
-    imagen: String?,
+    imagen: String,
     modifier: Modifier = Modifier,
     texto: String? = null,
     onClick: (() -> Unit)? = null,

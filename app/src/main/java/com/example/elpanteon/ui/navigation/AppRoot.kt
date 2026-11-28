@@ -139,7 +139,7 @@ fun AppRoot(diosViewModel: DiosViewModel) {
                             ) {
                                 Icon(
                                     Icons.Default.Menu,
-                                    contentDescription = "Menú"
+                                    contentDescription = stringResource(R.string.menu)
                                 )
                             }
                         }
@@ -175,7 +175,7 @@ fun AppRoot(diosViewModel: DiosViewModel) {
                                 ) {
                                     Icon(
                                         Icons.Default.Menu,
-                                        contentDescription = "Menú"
+                                        contentDescription = stringResource(R.string.menu)
                                     )
                                 }
                             }
@@ -188,13 +188,13 @@ fun AppRoot(diosViewModel: DiosViewModel) {
                 if (inicio || biblioteca) NavigationBar {
                     NavigationBarItem(selected = glosario, enabled = !glosario,
                         onClick = { navController.navegarPrincipal(Glosario) },
-                        icon = { Icon(Icons.Default.Style, "Catálogo") }, label = { Text("Glosario") })
+                        icon = { Icon(Icons.Default.Style, stringResource(R.string.glosario)) }, label = { Text(stringResource(R.string.glosario)) })
                     NavigationBarItem(selected = inicio, enabled = !inicio,
                         onClick = { navController.navegarPrincipal(Inicio) },
-                        icon = { Icon(Icons.Default.Home, "Inicio") }, label = { Text("Home") })
+                        icon = { Icon(Icons.Default.Home, stringResource(R.string.home)) }, label = { Text(stringResource(R.string.home)) })
                     NavigationBarItem(selected = biblioteca, enabled = !biblioteca,
                         onClick = { navController.navegarPrincipal(Biblioteca) },
-                        icon = { Icon(Icons.Default.Favorite, "Biblioteca") }, label = { Text("Biblioteca") })
+                        icon = { Icon(Icons.Default.Favorite, stringResource(R.string.biblioteca)) }, label = { Text(stringResource(R.string.biblioteca)) })
                 }
             },
 
@@ -212,7 +212,10 @@ fun AppRoot(diosViewModel: DiosViewModel) {
         ) { padding ->
 
             AppNavGraph(navController, diosViewModel, snackbarHostState,
-                modifier = Modifier.fillMaxSize().padding(padding).consumeWindowInsets(padding))
+                modifier = Modifier
+                    .fillMaxSize()
+                    .padding(padding)
+                    .consumeWindowInsets(padding))
         }
     }
 }
